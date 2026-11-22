@@ -4,7 +4,7 @@
 
 **Hi Series Tools · Engineers' Own Toolkit!**
 
-A collection of battle-tested tools for engineers — proxy configuration, DNSLog, directory scanning, AI-driven pentest automation, code editing, and SSH terminal.
+A collection of battle-tested tools for engineers — proxy configuration, DNSLog, directory scanning, AI-driven pentest automation, code editing, a Git client, Markdown notes, and SSH terminal.
 
 [![License](https://img.shields.io/badge/License-MIT-2EA043?logo=opensourceinitiative&logoColor=white)](LICENSE)
 [![Website](https://img.shields.io/badge/Website-tools.hicode.top-1F6FEB?logo=googlechrome&logoColor=white)](https://tools.hicode.top)
@@ -28,6 +28,8 @@ A collection of battle-tested tools for engineers — proxy configuration, DNSLo
 | [🤖 **HiSecAgent**](https://github.com/hicode0101/HiSecAgent) | AI Security Agent | AI-driven automated pentest & vulnerability assessment |
 | [✏️ **HiEditor**](https://github.com/hicode0101/HiEditor) | Code Editor | Lightweight, fast, plugin-based, cross-platform |
 | [🚀 **HiEditor Pro**](https://github.com/hicode0101/HiEditorPro) | Large-File Editor | EmEditor-class for Windows; opens GB-scale files in milliseconds |
+| [🌿 **HiGit**](https://github.com/hicode0101/HiGit) | Git Client | Dependency-free, cross-platform, Fluent-style graphical Git client — no Git installation needed |
+| [📓 **HiNote**](https://github.com/hicode0101/HiNote) | Markdown Notes | Local-first minimal Markdown notebook — pasted screenshots auto-saved to disk |
 | [🖥️ **HiShell**](https://github.com/hicode0101/HiShell-Release) | SSH Terminal | Cross-platform SSH terminal & SFTP manager — a perfect Xshell / Tabby replacement |
 
 
@@ -133,6 +135,39 @@ A collection of battle-tested tools for engineers — proxy configuration, DNSLo
 - 🔍 **Whole-file search in seconds** — finding a needle in a haystack, instantly
 
 [![GitHub](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Get_the_Tool-GitHub_Repo-0969DA?logo=github&logoColor=white)](https://github.com/hicode0101/HiEditorPro/releases)
+
+---
+
+## 🌿 HiGit — Graphical Git Client
+
+> Zero dependency, cross-platform, Fluent-style — version control without installing Git.
+
+- 🧩 Built with **Tauri 2 + Rust (libgit2)** — **no system Git installation needed**, works out of the box
+- 🗂️ **Repository management**: create (with .gitignore templates) / clone by URL / add local repos, drag-to-sort list
+- 📝 **Changes & commits**: file status overview, batch staging / discarding, commit message validation and **Amend** support
+- 🔃 **Sync & branches**: push / pull / fetch with force-push confirmation; branch create / rename / checkout / **merge** (with conflict file list)
+- 🕘 **History & diffs**: paginated history filterable by message / author / hash, unified / side-by-side diff views
+- 🔐 **Identity & credentials**: HTTPS password / token, SSH key management, system credential manager support
+- 🌍 Light / dark / system themes, hot-switchable **Chinese & English** UI, built-in network proxy settings
+
+[![GitHub](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Get_the_Tool-GitHub_Repo-0969DA?logo=github&logoColor=white)](https://github.com/hicode0101/HiGit)
+
+---
+
+## 📓 HiNote — Local-First Markdown Notebook
+
+> Minimal, fast, purely local — your notes are just plain text files.
+
+- 📸 **Pasted screenshots auto-saved to disk** — just paste, no manual saving or file management needed
+- 📝 Markdown editing based on **CodeMirror 6**, with **editor / split / preview** views and synced scrolling
+- 🗄️ **Purely local storage** — no database, no cloud dependency; notes live in a local folder as plain text
+- 🗂️ **Workspace management**: file tree, full-text search (file names + content), auto-refresh on external changes
+- 🈶 Auto-detects **UTF-8 / UTF-16 / GBK / GB18030** encodings; files are saved in their original encoding
+- 🖼️ Image gallery preview, relative-path link navigation and linked image deletion
+- 📊 Embedded **drawio board** — create .dio files and export SVG / PNG, fully offline
+- 🔍 VS Code-style find panel, syntax highlighting for **20+ languages**, JSON / XML formatting, PDF reading
+
+[![GitHub](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Get_the_Tool-GitHub_Repo-0969DA?logo=github&logoColor=white)](https://github.com/hicode0101/HiNote)
 
 ---
 

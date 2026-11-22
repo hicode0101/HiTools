@@ -4,7 +4,7 @@
 
 **Hi 系列工具 · 工程师自己的工具！**
 
-一系列面向工程师们的实战工具合集，覆盖代理配置、DNSLog、目录扫描、AI 自动化渗透、代码编辑与 SSH 终端。
+一系列面向工程师们的实战工具合集，覆盖代理配置、DNSLog、目录扫描、AI 自动化渗透、代码编辑、Git 客户端、Markdown 笔记与 SSH 终端。
 
 [![License](https://img.shields.io/badge/License-MIT-2EA043?logo=opensourceinitiative&logoColor=white)](LICENSE)
 [![Website](https://img.shields.io/badge/%E5%AE%98%E7%BD%91-tools.hicode.top-1F6FEB?logo=googlechrome&logoColor=white)](https://tools.hicode.top)
@@ -28,6 +28,8 @@
 | [🤖 **HiSecAgent**](https://github.com/hicode0101/HiSecAgent) | AI 安全智能体 | AI 驱动的自动化渗透测试与漏洞评估平台 |
 | [✏️ **HiEditor**](https://github.com/hicode0101/HiEditor) | 代码编辑器 | 轻量、快速、插件化的跨平台编辑器 |
 | [🚀 **HiEditor Pro**](https://github.com/hicode0101/HiEditorPro) | 大文件编辑器 | 对标 EmEditor，GB 级文件毫秒级打开 |
+| [🌿 **HiGit**](https://github.com/hicode0101/HiGit) | Git 客户端 | 零依赖、跨平台、Fluent 风格的图形化 Git 客户端，无需安装 Git |
+| [📓 **HiNote**](https://github.com/hicode0101/HiNote) | Markdown 笔记 | 本地优先的极简 Markdown 笔记本，截图粘贴自动保存到本地 |
 | [🖥️ **HiShell**](https://github.com/hicode0101/HiShell-Release) | SSH 终端 | 跨平台 SSH 终端与 SFTP 管理，完美替代 Xshell / Tabby |
 
 
@@ -133,6 +135,39 @@
 - 🔍 **全文件搜索秒级完成**，大海捞针只在瞬息之间
 
 [![GitHub](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_%E8%8E%B7%E5%8F%96%E5%B7%A5%E5%85%B7-GitHub%E4%BB%93%E5%BA%93-0969DA?logo=github&logoColor=white)](https://github.com/hicode0101/HiEditorPro/releases)
+
+---
+
+## 🌿 HiGit — 图形化 Git 客户端
+
+> 零依赖、跨平台、Fluent 风格，无需安装 Git 即可完成版本控制。
+
+- 🧩 基于 **Tauri 2 + Rust（libgit2）** 实现，**无需系统安装 Git**，开箱即用
+- 🗂️ **仓库管理**：新建（含 .gitignore 模板）/ URL 克隆 / 添加本地仓库，列表拖拽排序
+- 📝 **变更与提交**：文件状态一览、批量暂存 / 丢弃、提交信息校验与 **Amend** 支持
+- 🔃 **同步与分支**：推送 / 拉取 / 抓取、强制推送确认；分支新建 / 重命名 / 检出 / **合并**（含冲突文件列表）
+- 🕘 **历史与差异**：分页历史可按消息 / 作者 / hash 过滤，统一 / 并排双视图差异对比
+- 🔐 **身份与凭证**：HTTPS 密码 / Token、SSH 密钥管理，可接入系统凭证管理器
+- 🌍 浅 / 深 / 跟随系统主题，**中英双语**热切换，内置网络代理设置
+
+[![GitHub](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_%E8%8E%B7%E5%8F%96%E5%B7%A5%E5%85%B7-GitHub%E4%BB%93%E5%BA%93-0969DA?logo=github&logoColor=white)](https://github.com/hicode0101/HiGit)
+
+---
+
+## 📓 HiNote — 本地优先 Markdown 笔记本
+
+> 极简、快速、纯本地存储，笔记就是手中的一堆纯文本文件。
+
+- 📸 **粘贴截图自动落盘**：截图直接粘贴进笔记，自动保存到本地磁盘，无需手动保存管理文件
+- 📝 基于 **CodeMirror 6** 的 Markdown 编辑，支持**编辑 / 分屏 / 预览**三种视图与滚动同步
+- 🗄️ **纯本地存储**：无数据库、无云依赖，笔记以纯文本保存在本地文件夹
+- 🗂️ **工作区管理**：文件树增删改名、全文搜索（文件名 + 内容）、外部修改自动刷新
+- 🈶 自动识别 **UTF-8 / UTF-16 / GBK / GB18030** 等编码，保存时保持原编码不乱码
+- 🖼️ 图片画廊预览、相对路径链接跳转与图片联动删除
+- 📊 内嵌 **drawio 画板**，新建 .dio 文件并可导出 SVG / PNG，完全离线可用
+- 🔍 VS Code 风格查找面板、**20+ 语言**语法高亮、JSON / XML 格式化、PDF 阅读
+
+[![GitHub](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_%E8%8E%B7%E5%8F%96%E5%B7%A5%E5%85%B7-GitHub%E4%BB%93%E5%BA%93-0969DA?logo=github&logoColor=white)](https://github.com/hicode0101/HiNote)
 
 ---
 
