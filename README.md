@@ -30,7 +30,7 @@
 | [🚀 **HiEditor Pro**](https://github.com/hicode0101/HiEditorPro) | 大文件编辑器 | 对标 EmEditor，GB 级文件毫秒级打开 |
 | [🌿 **HiGit**](https://github.com/hicode0101/HiGit) | Git 客户端 | 零依赖、跨平台、Fluent 风格的图形化 Git 客户端，无需安装 Git |
 | [📓 **HiNote**](https://github.com/hicode0101/HiNote) | Markdown 笔记 | 本地优先的极简 Markdown 笔记本，截图粘贴自动保存到本地 |
-| [🖥️ **HiShell**](https://github.com/hicode0101/HiShell-Release) | SSH 终端 | 跨平台 SSH 终端与 SFTP 管理，完美替代 Xshell / Tabby |
+| [🖥️ **HiShell**](https://github.com/hicode0101/HiShell) | SSH 终端 | 跨平台 SSH 终端与 SFTP 管理，完美替代 Xshell / Tabby |
 
 
 > 以上工具均**永久免费**，采用逐步开源的方式，目前已有部分工具开放源码。
@@ -181,7 +181,7 @@
 - 🔀 支持**本地 / 远程 / 动态（SOCKS5）三种 SSH 端口转发**
 - 🌍 界面支持**中英双语**，会话管理器可拖拽排序、复制与快速连接
 
-[![Release](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_%E8%8E%B7%E5%8F%96%E5%B7%A5%E5%85%B7-%E4%BA%8C%E8%BF%9B%E5%88%B6%E4%B8%8B%E8%BD%BD-F0883E?logo=github&logoColor=white)](https://github.com/hicode0101/HiShell-Release/releases)
+[![GitHub](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_%E8%8E%B7%E5%8F%96%E5%B7%A5%E5%85%B7-GitHub%E4%BB%93%E5%BA%93-0969DA?logo=github&logoColor=white)](https://github.com/hicode0101/HiShell)
 
 ---
 

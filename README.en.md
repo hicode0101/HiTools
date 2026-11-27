@@ -30,7 +30,7 @@ A collection of battle-tested tools for engineers — proxy configuration, DNSLo
 | [🚀 **HiEditor Pro**](https://github.com/hicode0101/HiEditorPro) | Large-File Editor | EmEditor-class for Windows; opens GB-scale files in milliseconds |
 | [🌿 **HiGit**](https://github.com/hicode0101/HiGit) | Git Client | Dependency-free, cross-platform, Fluent-style graphical Git client — no Git installation needed |
 | [📓 **HiNote**](https://github.com/hicode0101/HiNote) | Markdown Notes | Local-first minimal Markdown notebook — pasted screenshots auto-saved to disk |
-| [🖥️ **HiShell**](https://github.com/hicode0101/HiShell-Release) | SSH Terminal | Cross-platform SSH terminal & SFTP manager — a perfect Xshell / Tabby replacement |
+| [🖥️ **HiShell**](https://github.com/hicode0101/HiShell) | SSH Terminal | Cross-platform SSH terminal & SFTP manager — a perfect Xshell / Tabby replacement |
 
 
 > All tools above are **free forever** and being open-sourced progressively — some of them are already open source.
@@ -181,7 +181,7 @@ A collection of battle-tested tools for engineers — proxy configuration, DNSLo
 - 🔀 **Local / remote / dynamic (SOCKS5)** SSH port forwarding
 - 🌍 **Chinese & English** UI, with a session manager supporting drag-to-sort, duplication and quick connect
 
-[![Release](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Get_the_Tool-Binary_Download-F0883E?logo=github&logoColor=white)](https://github.com/hicode0101/HiShell-Release/releases)
+[![GitHub](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Get_the_Tool-GitHub_Repo-0969DA?logo=github&logoColor=white)](https://github.com/hicode0101/HiShell)
 
 ---
 
