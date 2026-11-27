@@ -18,7 +18,7 @@ docs/
 
 ## 本地开发
 
-环境要求：Ruby 3.4+（本机已安装 **Ruby 3.4.11** 于 `C:\Ruby34-x64`，含 Jekyll 4.4.1，已加入用户 PATH）。
+环境要求：Ruby 3.4+（本机已安装 **Ruby 3.4.13** 于 `D:\DevEnv\Ruby34-x64`，含 MSYS2 工具链与 Jekyll 4.4.1，安装器已写入用户 PATH）。
 
 ```bash
 cd docs
