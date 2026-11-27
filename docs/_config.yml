@@ -3,7 +3,7 @@
 
 title: HiTools
 tagline: Hi 系列工具 · 工程师自己的工具
-description: 面向工程师们的实战工具合集 —— 代理配置、请求调试、DNSLog、目录扫描、AI 自动化渗透、代码编辑、Git 客户端、Markdown 笔记与 SSH 终端。
+description: 面向工程师们的实战工具合集 —— 代理配置、请求调试、DNSLog、目录扫描、AI 自动化渗透、代码编辑、Git 客户端、Markdown 笔记、SSH 终端与屏幕分享。
 url: https://tools.hicode.top
 baseurl: ""
 lang: zh-CN

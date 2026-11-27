@@ -65,3 +65,9 @@
   tag: SSH 终端
   desc: 工程师爱用的跨平台 SSH 终端，完美替代 Xshell / Tabby，多标签终端 + SFTP 文件管理，内置密钥管理与三种端口转发。
   url: https://github.com/hicode0101/HiShell
+
+- name: HiScreen
+  icon: 📺
+  tag: 屏幕分享
+  desc: 基于 Rust + Tauri 2 + Vue 3 的局域网屏幕分享工具，主机选屏开分享，观众浏览器扫码即看，无需安装客户端；系统声音与麦克风同步推流，支持画质实时可调、观众管理与连接密码保护。
+  url: https://github.com/hicode0101/HiScreen

@@ -4,7 +4,7 @@
 
 **Hi Series Tools · Engineers' Own Toolkit!**
 
-A collection of battle-tested tools for engineers — proxy configuration, DNSLog, directory scanning, AI-driven pentest automation, code editing, a Git client, Markdown notes, and SSH terminal.
+A collection of battle-tested tools for engineers — proxy configuration, DNSLog, directory scanning, AI-driven pentest automation, code editing, a Git client, Markdown notes, an SSH terminal, and LAN screen sharing.
 
 [![License](https://img.shields.io/badge/License-MIT-2EA043?logo=opensourceinitiative&logoColor=white)](LICENSE)
 [![Website](https://img.shields.io/badge/Website-tools.hicode.top-1F6FEB?logo=googlechrome&logoColor=white)](https://tools.hicode.top)
@@ -31,6 +31,7 @@ A collection of battle-tested tools for engineers — proxy configuration, DNSLo
 | [🌿 **HiGit**](https://github.com/hicode0101/HiGit) | Git Client | Dependency-free, cross-platform, Fluent-style graphical Git client — no Git installation needed |
 | [📓 **HiNote**](https://github.com/hicode0101/HiNote) | Markdown Notes | Local-first minimal Markdown notebook — pasted screenshots auto-saved to disk |
 | [🖥️ **HiShell**](https://github.com/hicode0101/HiShell) | SSH Terminal | Cross-platform SSH terminal & SFTP manager — a perfect Xshell / Tabby replacement |
+| [📺 **HiScreen**](https://github.com/hicode0101/HiScreen) | Screen Sharing | LAN screen sharing — watch in the browser via QR code, with system audio & mic in sync |
 
 
 > All tools above are **free forever** and being open-sourced progressively — some of them are already open source.
@@ -182,6 +183,22 @@ A collection of battle-tested tools for engineers — proxy configuration, DNSLo
 - 🌍 **Chinese & English** UI, with a session manager supporting drag-to-sort, duplication and quick connect
 
 [![GitHub](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Get_the_Tool-GitHub_Repo-0969DA?logo=github&logoColor=white)](https://github.com/hicode0101/HiShell)
+
+---
+
+## 📺 HiScreen — LAN Screen Sharing
+
+> Pick a screen and start sharing on the host — viewers watch in the browser via QR code, nothing to install.
+
+- 🖥️ **Multi-monitor selection**: enumerate all physical monitors, share any one, switch live mid-session
+- 🌐 **Scan to watch in the browser**: open `http://host-ip:7870` on any phone / tablet / PC — zero installation
+- 🔊 **System audio & mic in sync**: system audio streams with the video; mic is optional with device picking and volume control, auto-mixed
+- 🎛️ **Adjustable quality**: JPEG quality (10–100%) and frame rate (10–60 FPS) take effect instantly, no restart needed
+- 👥 **Audience management**: live viewer list, broadcast notices, one-click disconnect / kick
+- 🔒 **Connection password**: random 6-character password; repeated failures lock the IP
+- 🧩 Built with **Rust + Tauri 2 + Vue 3**, cross-platform on **Windows / macOS / Linux**
+
+[![GitHub](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Get_the_Tool-GitHub_Repo-0969DA?logo=github&logoColor=white)](https://github.com/hicode0101/HiScreen)
 
 ---
 
