@@ -6,7 +6,6 @@
 
 A collection of battle-tested tools for engineers — proxy configuration, DNSLog, directory scanning, AI-driven pentest automation, code editing, a Git client, Markdown notes, an SSH terminal, and LAN screen sharing.
 
-[![License](https://img.shields.io/badge/License-MIT-2EA043?logo=opensourceinitiative&logoColor=white)](LICENSE)
 [![Website](https://img.shields.io/badge/Website-tools.hicode.top-1F6FEB?logo=googlechrome&logoColor=white)](https://tools.hicode.top)
 [![WeChat](https://img.shields.io/badge/WeChat-hicode0101-07C160?logo=wechat&logoColor=white)](#-contact)
 

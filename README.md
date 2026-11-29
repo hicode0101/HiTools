@@ -6,7 +6,6 @@
 
 一系列面向工程师们的实战工具合集，覆盖代理配置、DNSLog、目录扫描、AI 自动化渗透、代码编辑、Git 客户端、Markdown 笔记、SSH 终端与屏幕分享。
 
-[![License](https://img.shields.io/badge/License-MIT-2EA043?logo=opensourceinitiative&logoColor=white)](LICENSE)
 [![Website](https://img.shields.io/badge/%E5%AE%98%E7%BD%91-tools.hicode.top-1F6FEB?logo=googlechrome&logoColor=white)](https://tools.hicode.top)
 [![WeChat](https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1-hicode0101-07C160?logo=wechat&logoColor=white)](#-联系作者)
 
