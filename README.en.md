@@ -23,7 +23,7 @@ A collection of battle-tested tools for engineers — proxy configuration, DNSLo
 | [🛡️ **HiProxy**](https://github.com/hicode0101/HiProxy) | Chrome Extension | Proxy switcher for all Chromium-based browsers |
 | [🎭 **HiModify**](https://github.com/hicode0101/HiModify) | Chrome Extension | Request header modifier & API mocker (MV3) |
 | [🔌 **HiLocalProxy**](https://github.com/hicode0101/HiLocalProxy) | Local Proxy | Authenticated proxy → credential-free local proxy |
-| [🌐 **HiDnsLog**](https://github.com/hicode0101/HiDnsLog-Release) | DNSLog Platform | Self-hostable, with rebinding & SSRF bypass |
+| [🌐 **HiDnsLog**](https://github.com/hicode0101/HiDnsLog) | DNSLog Platform | Self-hostable, with rebinding & SSRF bypass |
 | [📂 **HiDir**](https://github.com/hicode0101/HiDir) | Directory Scanner | dirsearch-like directory scanner in Go |
 | [🤖 **HiSecAgent**](https://github.com/hicode0101/HiSecAgent) | AI Security Agent | AI-driven automated pentest & vulnerability assessment |
 | [✏️ **HiEditor**](https://github.com/hicode0101/HiEditor) | Code Editor | Lightweight, fast, plugin-based, cross-platform |
@@ -82,7 +82,7 @@ A collection of battle-tested tools for engineers — proxy configuration, DNSLo
 - 🎯 **A / CNAME rebinding** with configurable resolution order — no more massive random collisions
 - 🧪 **SSRF redirect bypass**, compatible with **Burp Collaborator**
 
-[![Release](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Get_the_Tool-Binary_Download-F0883E?logo=github&logoColor=white)](https://github.com/hicode0101/HiDnsLog-Release/releases)
+[![Release](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Get_the_Tool-Binary_Download-F0883E?logo=github&logoColor=white)](https://github.com/hicode0101/HiDnsLog/releases)
 
 ---
 

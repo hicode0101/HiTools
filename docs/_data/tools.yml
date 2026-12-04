@@ -22,7 +22,7 @@
   icon: 🌐
   tag: DNSLog 平台
   desc: 可私有化部署的 DNSLog 平台，支持 TTL = 0、A / CNAME 重绑定与 SSRF 跳转绕过，兼容 Burp Collaborator。
-  url: https://github.com/hicode0101/HiDnsLog-Release
+  url: https://github.com/hicode0101/HiDnsLog
 
 - name: HiDir
   icon: 📂
