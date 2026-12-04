@@ -4,9 +4,8 @@
 
 **Hi Series Tools · Engineers' Own Toolkit!**
 
-A collection of battle-tested tools for engineers — proxy configuration, DNSLog, directory scanning, AI-driven pentest automation, code editing, and SSH terminal.
+A collection of battle-tested tools for engineers — proxy configuration, DNSLog, directory scanning, AI-driven pentest automation, code editing, a Git client, Markdown notes, an SSH terminal, and LAN screen sharing.
 
-[![License](https://img.shields.io/badge/License-MIT-2EA043?logo=opensourceinitiative&logoColor=white)](LICENSE)
 [![Website](https://img.shields.io/badge/Website-tools.hicode.top-1F6FEB?logo=googlechrome&logoColor=white)](https://tools.hicode.top)
 [![WeChat](https://img.shields.io/badge/WeChat-hicode0101-07C160?logo=wechat&logoColor=white)](#-contact)
 
@@ -28,7 +27,10 @@ A collection of battle-tested tools for engineers — proxy configuration, DNSLo
 | [🤖 **HiSecAgent**](https://github.com/hicode0101/HiSecAgent) | AI Security Agent | AI-driven automated pentest & vulnerability assessment |
 | [✏️ **HiEditor**](https://github.com/hicode0101/HiEditor) | Code Editor | Lightweight, fast, plugin-based, cross-platform |
 | [🚀 **HiEditor Pro**](https://github.com/hicode0101/HiEditorPro) | Large-File Editor | EmEditor-class for Windows; opens GB-scale files in milliseconds |
-| [🖥️ **HiShell**](https://github.com/hicode0101/HiShell-Release) | SSH Terminal | Cross-platform SSH terminal & SFTP manager — a perfect Xshell / Tabby replacement |
+| [🌿 **HiGit**](https://github.com/hicode0101/HiGit) | Git Client | Dependency-free, cross-platform, Fluent-style graphical Git client — no Git installation needed |
+| [📓 **HiNote**](https://github.com/hicode0101/HiNote) | Markdown Notes | Local-first minimal Markdown notebook — pasted screenshots auto-saved to disk |
+| [🖥️ **HiShell**](https://github.com/hicode0101/HiShell) | SSH Terminal | Cross-platform SSH terminal & SFTP manager — a perfect Xshell / Tabby replacement |
+| [📺 **HiScreen**](https://github.com/hicode0101/HiScreen) | Screen Sharing | LAN screen sharing — watch in the browser via QR code, with system audio & mic in sync |
 
 
 > All tools above are **free forever** and being open-sourced progressively — some of them are already open source.
@@ -136,6 +138,39 @@ A collection of battle-tested tools for engineers — proxy configuration, DNSLo
 
 ---
 
+## 🌿 HiGit — Graphical Git Client
+
+> Zero dependency, cross-platform, Fluent-style — version control without installing Git.
+
+- 🧩 Built with **Tauri 2 + Rust (libgit2)** — **no system Git installation needed**, works out of the box
+- 🗂️ **Repository management**: create (with .gitignore templates) / clone by URL / add local repos, drag-to-sort list
+- 📝 **Changes & commits**: file status overview, batch staging / discarding, commit message validation and **Amend** support
+- 🔃 **Sync & branches**: push / pull / fetch with force-push confirmation; branch create / rename / checkout / **merge** (with conflict file list)
+- 🕘 **History & diffs**: paginated history filterable by message / author / hash, unified / side-by-side diff views
+- 🔐 **Identity & credentials**: HTTPS password / token, SSH key management, system credential manager support
+- 🌍 Light / dark / system themes, hot-switchable **Chinese & English** UI, built-in network proxy settings
+
+[![GitHub](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Get_the_Tool-GitHub_Repo-0969DA?logo=github&logoColor=white)](https://github.com/hicode0101/HiGit)
+
+---
+
+## 📓 HiNote — Local-First Markdown Notebook
+
+> Minimal, fast, purely local — your notes are just plain text files.
+
+- 📸 **Pasted screenshots auto-saved to disk** — just paste, no manual saving or file management needed
+- 📝 Markdown editing based on **CodeMirror 6**, with **editor / split / preview** views and synced scrolling
+- 🗄️ **Purely local storage** — no database, no cloud dependency; notes live in a local folder as plain text
+- 🗂️ **Workspace management**: file tree, full-text search (file names + content), auto-refresh on external changes
+- 🈶 Auto-detects **UTF-8 / UTF-16 / GBK / GB18030** encodings; files are saved in their original encoding
+- 🖼️ Image gallery preview, relative-path link navigation and linked image deletion
+- 📊 Embedded **drawio board** — create .dio files and export SVG / PNG, fully offline
+- 🔍 VS Code-style find panel, syntax highlighting for **20+ languages**, JSON / XML formatting, PDF reading
+
+[![GitHub](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Get_the_Tool-GitHub_Repo-0969DA?logo=github&logoColor=white)](https://github.com/hicode0101/HiNote)
+
+---
+
 ## 🖥️ HiShell — SSH Terminal
 
 > An engineer-friendly SSH terminal — a perfect replacement for XShell and Tabby.
@@ -146,7 +181,23 @@ A collection of battle-tested tools for engineers — proxy configuration, DNSLo
 - 🔀 **Local / remote / dynamic (SOCKS5)** SSH port forwarding
 - 🌍 **Chinese & English** UI, with a session manager supporting drag-to-sort, duplication and quick connect
 
-[![Release](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Get_the_Tool-Binary_Download-F0883E?logo=github&logoColor=white)](https://github.com/hicode0101/HiShell-Release/releases)
+[![GitHub](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Get_the_Tool-GitHub_Repo-0969DA?logo=github&logoColor=white)](https://github.com/hicode0101/HiShell)
+
+---
+
+## 📺 HiScreen — LAN Screen Sharing
+
+> Pick a screen and start sharing on the host — viewers watch in the browser via QR code, nothing to install.
+
+- 🖥️ **Multi-monitor selection**: enumerate all physical monitors, share any one, switch live mid-session
+- 🌐 **Scan to watch in the browser**: open `http://host-ip:7870` on any phone / tablet / PC — zero installation
+- 🔊 **System audio & mic in sync**: system audio streams with the video; mic is optional with device picking and volume control, auto-mixed
+- 🎛️ **Adjustable quality**: JPEG quality (10–100%) and frame rate (10–60 FPS) take effect instantly, no restart needed
+- 👥 **Audience management**: live viewer list, broadcast notices, one-click disconnect / kick
+- 🔒 **Connection password**: random 6-character password; repeated failures lock the IP
+- 🧩 Built with **Rust + Tauri 2 + Vue 3**, cross-platform on **Windows / macOS / Linux**
+
+[![GitHub](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Get_the_Tool-GitHub_Repo-0969DA?logo=github&logoColor=white)](https://github.com/hicode0101/HiScreen)
 
 ---
 

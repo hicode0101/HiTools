@@ -48,8 +48,26 @@
   desc: 对标 EmEditor 的 Windows 大文件文本编辑器，GB 级文件毫秒级打开，全文件搜索秒级完成。
   url: https://github.com/hicode0101/HiEditorPro
 
+- name: HiGit
+  icon: 🌿
+  tag: Git 客户端
+  desc: 零依赖、跨平台、Fluent 风格的图形化 Git 客户端，基于 Tauri 2 + Rust（libgit2），无需安装 Git 即可完成仓库管理、提交、同步、分支与历史差异对比。
+  url: https://github.com/hicode0101/HiGit
+
+- name: HiNote
+  icon: 📓
+  tag: Markdown 笔记
+  desc: 本地优先的极简 Markdown 笔记本，纯本地存储，无数据库与云依赖；粘贴截图自动落盘，内置 drawio 画板与多编码识别。
+  url: https://github.com/hicode0101/HiNote
+
 - name: HiShell
   icon: 🖥️
   tag: SSH 终端
   desc: 工程师爱用的跨平台 SSH 终端，完美替代 Xshell / Tabby，多标签终端 + SFTP 文件管理，内置密钥管理与三种端口转发。
-  url: https://github.com/hicode0101/HiShell-Release/releases
+  url: https://github.com/hicode0101/HiShell
+
+- name: HiScreen
+  icon: 📺
+  tag: 屏幕分享
+  desc: 基于 Rust + Tauri 2 + Vue 3 的局域网屏幕分享工具，主机选屏开分享，观众浏览器扫码即看，无需安装客户端；系统声音与麦克风同步推流，支持画质实时可调、观众管理与连接密码保护。
+  url: https://github.com/hicode0101/HiScreen
