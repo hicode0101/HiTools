@@ -84,7 +84,7 @@ A collection of battle-tested tools for engineers — proxy configuration, DNSLo
 - 🎯 **A / CNAME rebinding** with configurable resolution order — no more massive random collisions
 - 🧪 **SSRF redirect bypass**, compatible with **Burp Collaborator**
 
-[![Release](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Get_the_Tool-Binary_Download-F0883E?logo=github&logoColor=white)](https://github.com/hicode0101/HiDnsLog/releases)
+[![GitHub](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Get_the_Tool-GitHub_Repo-0969DA?logo=github&logoColor=white)](https://github.com/hicode0101/HiDnsLog)
 
 ---
 

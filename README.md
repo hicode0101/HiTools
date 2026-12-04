@@ -84,7 +84,7 @@
 - 🎯 支持 **A 记录 / CNAME 记录重绑定**，并可指定重绑定的解析顺序，一切尽在掌控，无需大量随机碰撞
 - 🧪 支持 **SSRF 跳转绕过**，兼容 **Burp Collaborator**
 
-[![Release](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_%E8%8E%B7%E5%8F%96%E5%B7%A5%E5%85%B7-%E4%BA%8C%E8%BF%9B%E5%88%B6%E4%B8%8B%E8%BD%BD-F0883E?logo=github&logoColor=white)](https://github.com/hicode0101/HiDnsLog/releases)
+[![GitHub](https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_%E8%8E%B7%E5%8F%96%E5%B7%A5%E5%85%B7-GitHub%E4%BB%93%E5%BA%93-0969DA?logo=github&logoColor=white)](https://github.com/hicode0101/HiDnsLog)
 
 ---
 
